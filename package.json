@@ -1,0 +1,10 @@
+{
+  "name": "rmq",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {},
+  "dependencies": {
+    "amqplib": "^0.10.9",
+    "hono": "^4.10.4"
+  }
+}
